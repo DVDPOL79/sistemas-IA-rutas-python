@@ -10,6 +10,7 @@ conexiones = {
     "C": {"E": 6},
     "D": {"C": 3},
     "E": {}  # nodo terminal, sin salidas
+    "F": {"A": 3}
 }
 
 # Algoritmo de búsqueda: Dijkstra (mejor ruta en grafos con pesos)
@@ -53,3 +54,4 @@ if __name__ == "__main__":
     destino = "E"
     ruta, tiempo = mejor_ruta(origen, destino)
     print(f"La mejor ruta de {origen} a {destino} es: {' -> '.join(ruta)} en {tiempo} minutos")
+
